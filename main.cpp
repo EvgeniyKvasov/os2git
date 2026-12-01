@@ -9,6 +9,7 @@
 #include "Commands\diff.hpp"
 #include "Commands\log.hpp"
 #include "Commands\init.hpp"
+#include "Commands\rm.hpp"
 #include "Commands\status.hpp"
 #include "Core\hash.hpp"
 
@@ -78,7 +79,14 @@ int main(int argc, char* argv[]){
 		}
 	}else if(strcmp(cmd, "branch") == 0){
 			return cmd_branch(argc, argv);
-		}else{
+		}else if(strcmp(cmd, "rm") == 0){
+			if(argc < 3){
+				cout << "Usage: os2git rm <file>" << endl;
+				return 1;
+			}else{
+				return cmd_rm(argv[2]);
+			}
+			}else{
 			cout << "Unknown command!" << endl;
 			return 1;
 	}
