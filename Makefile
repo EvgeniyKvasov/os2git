@@ -1,6 +1,6 @@
 CC = icc
 CFLAGS = 
-OBJS = init.obj main.obj hash.obj add.obj status.obj objects.obj checkout.obj diff.obj commit.obj log.obj config.obj
+OBJS = init.obj main.obj hash.obj add.obj status.obj objects.obj checkout.obj diff.obj commit.obj log.obj config.obj branch.obj
 
 os2git.exe: $(OBJS)
 	$(CC) $(OBJS) /Feos2git.exe
@@ -37,6 +37,9 @@ log.obj: Commands\log.cpp Commands\log.hpp
 	
 config.obj: Commands\config.cpp Commands\config.hpp 
 	$(CC) $(CFLAGS) /c Commands\config.cpp 
+	
+branch.obj: Commands\branch.cpp Commands\branch.hpp 
+	$(CC) $(CFLAGS) /c Commands\branch.cpp 
 	
 clean:
 	del *.obj os2git.exe

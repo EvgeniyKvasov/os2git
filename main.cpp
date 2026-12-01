@@ -2,6 +2,7 @@
 #include <string.h>
 #include <stdlib.h>
 #include "Commands\add.hpp"
+#include "Commands\branch.hpp"
 #include "Commands\checkout.hpp"
 #include "Commands\config.hpp"
 #include "Commands\commit.hpp"
@@ -74,6 +75,13 @@ int main(int argc, char* argv[]){
 				return 1;
 		}else{
 			return cmd_config(argc, argv);
+		}
+	}else if(strcmp(cmd, "branch") == 0){
+		if(argc < 3){
+			cout << "Branch command test!" << endl;
+			return 1;
+		}else{
+			return cmd_branch(argc, argv);
 		}
 	}else{
 		cout << "Unknown command!" << endl;
