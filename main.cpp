@@ -77,15 +77,10 @@ int main(int argc, char* argv[]){
 			return cmd_config(argc, argv);
 		}
 	}else if(strcmp(cmd, "branch") == 0){
-		if(argc < 3){
-			cout << "Branch command test!" << endl;
-			return 1;
-		}else{
 			return cmd_branch(argc, argv);
-		}
-	}else{
-		cout << "Unknown command!" << endl;
-		return 1;
+		}else{
+			cout << "Unknown command!" << endl;
+			return 1;
 	}
 	
 	return 0;
