@@ -7,6 +7,8 @@ Add commands diff, checkout and commit.
 Add log command.
 Add branch command.
 Add rm (remove) command.
+Add reset command.
+Add show command.
 
 Это попытка с нуля написать консольный гит-клиент для операционнйо системы OS/2 WARP.
 Я работаю в среде VisualAge C++ 3.0. У меня есть машина с OS/2 WARP 4.5 server, првоеряю код на ней, пишу и заливаю с Windows машины.
@@ -16,3 +18,6 @@ Add rm (remove) command.
 Добавлена команда log.
 Добавлена команда branch.
 Добавлена команда удаления файла rm.
+Добавлена команда reset.
+Добавлена команда show.
+

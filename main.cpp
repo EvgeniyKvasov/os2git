@@ -9,7 +9,9 @@
 #include "Commands\diff.hpp"
 #include "Commands\log.hpp"
 #include "Commands\init.hpp"
+#include "Commands\reset.hpp"
 #include "Commands\rm.hpp"
+#include "Commands\show.hpp"
 #include "Commands\status.hpp"
 #include "Core\hash.hpp"
 
@@ -86,7 +88,21 @@ int main(int argc, char* argv[]){
 			}else{
 				return cmd_rm(argv[2]);
 			}
-			}else{
+			}else if(strcmp(cmd, "reset") == 0){
+				if (argc < 3){
+					cout << "Usage: os2git reset <file>" << endl;
+					return 1;
+				}else{
+					return cmd_reset(argc, argv);
+				}
+			}else if(strcmp(cmd, "show") == 0){
+		if(argc < 3){
+			cout << "Usage: os2git show <sha1>" << endl;
+			return 1;
+		}else{
+			return cmd_show(argv[2]);
+		}
+	}else{
 			cout << "Unknown command!" << endl;
 			return 1;
 	}
