@@ -14,12 +14,20 @@
 #include "Commands\show.hpp"
 #include "Commands\status.hpp"
 #include "Core\hash.hpp"
+#include "Core\sha1.hpp"
 
 int main(int argc, char* argv[]){
 	if(argc < 2){
 		cout << "Enter your command!" << endl;
 		return 0;
 	}
+	
+	Sha1Ctx testCtx;
+    char testHex[48];
+    sha1_init(&testCtx);
+    sha1_update(&testCtx, (const unsigned char*)"abc", 3);
+    sha1_final(&testCtx, testHex);
+    cout << "SHA1('abc') = " << testHex << endl;
 	
 	const char* cmd = argv[1];
 	

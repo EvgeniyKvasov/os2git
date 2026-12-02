@@ -9,6 +9,7 @@ Add branch command.
 Add rm (remove) command.
 Add reset command.
 Add show command.
+Add sha-1 realization (test version).
 
 Это попытка с нуля написать консольный гит-клиент для операционнйо системы OS/2 WARP.
 Я работаю в среде VisualAge C++ 3.0. У меня есть машина с OS/2 WARP 4.5 server, првоеряю код на ней, пишу и заливаю с Windows машины.
@@ -20,4 +21,4 @@ Add show command.
 Добавлена команда удаления файла rm.
 Добавлена команда reset.
 Добавлена команда show.
-
+Добалвена реализация алгорифма хэширования sha-1 (только тест).
